@@ -7,7 +7,7 @@ Welcome to the test wiki!
 * 第二点
 * 第三点
 * 第四点
-
+![](http://upload-images.jianshu.io/upload_images/1018190-51b1b1ab89fc7d4a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ***
 分割线
 ***
